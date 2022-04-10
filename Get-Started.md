@@ -1,6 +1,6 @@
 Let's start using Milkshake ORM in our projects.
 
-First we import the maven repository
+## Add repository
 ```xml
 <repositories>
     <repository>
@@ -10,7 +10,7 @@ First we import the maven repository
 </repositories>
 ```
 
-Then we add the dependency
+## Add dependency
 ```xml
 <dependencies>
     <dependency>
