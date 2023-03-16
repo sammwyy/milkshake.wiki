@@ -1,4 +1,4 @@
-# Milkshake ODM
+# Milkshake
 
 This is the Milkshake documentation. Use the sideboard to navigate between the different pages.
 
